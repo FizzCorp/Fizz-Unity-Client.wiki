@@ -2,4 +2,4 @@
   * [Introduction](https://github.com/FizzCorp/Fizz-Unity-Client/wiki/1.-Introduction)
   * [Glossary](https://github.com/FizzCorp/Fizz-Unity-Client/wiki/2.-Glossary)
   * [Custom Messaging](https://github.com/FizzCorp/Fizz-Unity-Client/wiki/3.-Custom-Messaging)
-  * [Integration](https://github.com/FizzCorp/Fizz-Unity-Client/wiki/4.-Load-Balancing)
+  * [Load Balancing](https://github.com/FizzCorp/Fizz-Unity-Client/wiki/4.-Load-Balancing)
